@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "adbgrid": {
+      "command": "${workspaceFolder}/adbgrid-mcp",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "tool_timeout_sec": 120
+    }
+  }
+}
